@@ -1,5 +1,5 @@
 [project]
-name="service hub"
+name="service-hub"
 version="0.1.0"
 description=""
 requires-python=">=3.12"
@@ -19,4 +19,5 @@ dev = [
 line-length = 100
 
 [tool.pytest.init_options]
+pythonpath=["."]
 testpaths = ["tests"]

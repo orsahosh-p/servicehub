@@ -1,4 +1,3 @@
-
 .PHONY: test lint format typecheck
 
 test:
